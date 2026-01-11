@@ -1,0 +1,31 @@
+@charset "utf-8";
+body {
+  background-image: url("https://nicemobile.jp/wp/wp-content/uploads/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2025-02-26-11.14.16.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+body {
+ background-color: #bbf1ef;
+ font-family: 'Verdana','Hiragino Sans','Meiryo',sans-serif;
+}
+h1 {
+ font-size: 30px;
+}
+h2 {
+ font-size: 25px;
+}
+h1 {
+ font-size: 30px;
+ border: 3px solid #ffffff;
+ border-radius: 20px;
+ padding: 6px 0;
+ margin: 20px 0;
+ width: 310px;
+}
+body {
+  background-color: #bbf1ef;
+  color: #222222;
+  font-family: 'Verdana','Hiragino Sans','Meiryo',sans-serif;
+  margin-left: 60px;
+}
